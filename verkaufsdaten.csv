@@ -1,0 +1,26 @@
+Datum,Produkt,Kategorie,Menge,Einzelpreis,Region
+2025-01-15,Laptop 15 Zoll,Hardware,3,899.00,Wien
+2025-01-22,USB-Stick 64GB,Zubehör,25,20.49,Linz
+2025-02-03,Monitor 27 Zoll 4K,Hardware,5,452.00,Wien
+2025-02-14,Gaming-Maus,Zubehör,12,45.90,Salzburg
+2025-02-28,Mechanische Tastatur,Zubehör,8,129.99,Wien
+2025-03-10,Externe Festplatte 1TB,Hardware,15,89.50,Graz
+2025-03-22,Webcam HD,Hardware,7,65.00,Linz
+2025-03-29,Gaming-Headset,Zubehör,10,99.00,Wien
+2025-04-05,SSD 500GB,Hardware,20,75.00,Salzburg
+2025-04-18,Antivirus-Software,Software,30,49.99,Wien
+2025-05-02,Drucker Laser SW,Hardware,4,299.00,Graz
+2025-05-15,VPN-Dienst,Software,50,29.99,Linz
+2025-05-28,Gaming-Stuhl,Möbel,6,349.00,Wien
+2025-06-08,Grafikkarte 4GB,Hardware,3,250.00,Salzburg
+2025-06-19,HDMI-Kabel 2m,Zubehör,40,12.99,Wien
+2025-07-02,Betriebssystem-Lizenz,Software,15,149.00,Graz
+2025-07-15,Netzwerkkarte 10Gbit,Hardware,5,180.00,Linz
+2025-07-29,Smartphone Halterung,Zubehör,22,15.50,Wien
+2025-08-10,Laptop 15 Zoll,Hardware,2,899.00,Salzburg
+2025-08-25,Monitor 27 Zoll 4K,Hardware,3,452.00,Wien
+2025-09-08,SSD 500GB,Hardware,12,75.00,Linz
+2025-09-20,Gaming-Maus,Zubehör,18,45.90,Graz
+2025-10-03,Antivirus-Software,Software,25,49.99,Salzburg
+2025-10-17,Mechanische Tastatur,Zubehör,9,129.99,Wien
+2025-11-05,Drucker Laser SW,Hardware,2,299.00,Linz
